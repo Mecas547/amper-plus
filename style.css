@@ -119,6 +119,14 @@ h1 {
   margin-bottom: 32px;
 }
 
+/* Кнопки скачивания в ряд */
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
 .btn-download {
   display: inline-flex;
   align-items: center;
@@ -126,9 +134,9 @@ h1 {
   gap: 10px;
   background: var(--accent);
   color: #0e1117;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
-  padding: 18px 36px;
+  padding: 18px 28px;
   border-radius: 14px;
   text-decoration: none;
   transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
@@ -141,8 +149,30 @@ h1 {
   box-shadow: 0 14px 30px rgba(245, 184, 28, 0.35);
 }
 
+.btn-pc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 18px 24px;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
+}
+
+.btn-pc:hover {
+  border-color: var(--accent);
+  background: rgba(245, 184, 28, 0.08);
+  transform: translateY(-2px);
+}
+
 .hero-subnote {
-  margin-top: 14px;
+  margin-top: 16px;
   font-size: 13px;
   color: var(--text-muted);
 }
@@ -419,6 +449,9 @@ footer a:hover {
   .hero-grid {
     flex-direction: column;
     text-align: center;
+  }
+  .hero-buttons {
+    justify-content: center;
   }
   h1 {
     font-size: 34px;
