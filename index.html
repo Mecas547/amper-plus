@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amperplus — Сметный калькулятор электрика на Android</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>AMPER PLUS</span>
+      </a>
+      <div class="version-badge">Android • v1.0</div>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="tag-pill">Просто <strong>для электромонтажников ⚡</strong></div>
+        <h1>Смета и материалы прямо на объекте за 2 минуты</h1>
+        <p class="hero-desc">
+          Инструмент, сделанный мастером для мастеров. Забудьте про мятые блокноты и ночной Excel: считайте точки, кабель и комплектующие одной рукой прямо при заказчике.
+        </p>
+
+        <a href="amperplus.apk" download="Amperplus_v1.apk" class="btn-download">
+          ⬇ Скачать APK (Android)
+        </a>
+
+        <div class="hero-subnote">
+          Бесплатный тест на 1 объекте • Без регистрации и рекламы
+          <span>Если телефон запросит разрешение на установку из этого источника — нажмите «Разрешить»</span>
+        </div>
+      </div>
+
+      <div class="phone-frame">
+        <img src="objects.jpg" alt="Список объектов в Amperplus" class="zoomable">
+      </div>
+    </div>
+  </section>
+
+  <!-- Преимущества -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Заточено под реальный монтаж</h2>
+        <p>Ничего лишнего — только быстрый и точный подсчет</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-icon">⚡</span>
+          <h3>Работа по точкам и кабелю</h3>
+          <p>Мгновенный расчет стоимости работ: точки, штробление, укладка кабеля, сборка щита. Свой прайс настраивается за минуту.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">📦</span>
+          <h3>Смета по материалам</h3>
+          <p>Автоматический подбор кабеля, подрозетников, автоматов и расходников, чтобы не уйти в минус на закупке.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">📄</span>
+          <h3>Готовый итог заказчику</h3>
+          <p>Формирует аккуратную, понятную смету, которую можно сразу скинуть клиенту в мессенджер.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Экраны приложения -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Экраны приложения</h2>
+        <p>Понятный интерфейс без мелких кнопок и сложных меню (нажмите на экран, чтобы увеличить)</p>
+      </div>
+      <div class="screens-grid">
+        <div class="screen-item">
+          <div class="phone-frame">
+            <img src="screen1.jpg" alt="Расчет работ и точек" class="zoomable">
+          </div>
+          <div class="screen-caption">1. Расчет работ и точек</div>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame">
+            <img src="screen2.jpg" alt="Подсчет материалов" class="zoomable">
+          </div>
+          <div class="screen-caption">2. Подсчет материалов</div>
+        </div>
+
+        <div class="screen-item">
+          <div class="phone-frame">
+            <img src="screen3.jpg" alt="Готовая смета" class="zoomable">
+          </div>
+          <div class="screen-caption">3. Готовая смета</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- От разработчика -->
+  <section class="section section-compact">
+    <div class="container">
+      <div class="dev-box">
+        <h3>🛠 Пару слов от разработчика</h3>
+        <p>
+          Делал прогу для себя, чтобы не таскать ноутбук по стройкам. В базовой версии можно полноценно составить одну смету и сохранить один объект — этого хватит, чтобы проверить инструмент в бою. Если зайдет и понадобится вести больше объектов без ограничений, внутри есть раздел расширения доступа.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Обратная связь -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Чего не хватает в программе?</h2>
+        <p>Предлагайте идеи — добавлю нужные расчеты в следующих обновлениях</p>
+      </div>
+      <div class="feedback-box">
+        <form id="tgForm">
+          <div class="form-group">
+            <input type="text" id="userName" class="form-control" placeholder="Ваше имя (необязательно)">
+          </div>
+          <div class="form-group">
+            <textarea id="userIdea" class="form-control" placeholder="Идея, вопрос или замечание" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">Отправить в Telegram</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer>
+    <div class="container footer-inner">
+      <div>Разработка и поддержка: УНП [ВПИШИТЕ ВАШ УНП]</div>
+      <div>
+        Связь: <a href="https://t.me" target="_blank">Telegram</a>
+        &nbsp;•&nbsp;
+        <a href="#" id="openTerms">Условия использования</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальные окна -->
+  <div class="modal-overlay" id="imgModal">
+    <img id="imgModalContent" src="" alt="Увеличенный скриншот">
+  </div>
+
+  <div class="modal-overlay" id="termsModal">
+    <div class="terms-card">
+      <h3>Условия использования</h3>
+      <p>Приложение Amperplus предоставляется для предварительного расчета стоимости электромонтажных работ и материалов.</p>
+      <p>Базовая версия позволяет создать и сохранить 1 объект без ограничения по времени. Расширенный доступ без лимита объектов активируется внутри приложения.</p>
+      <p>Данные смет хранятся локально на устройстве пользователя и не передаются третьим лицам.</p>
+      <button class="btn-close-terms" id="closeTerms">Понятно</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
